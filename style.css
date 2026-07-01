@@ -1,0 +1,85 @@
+h1.heading{
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    text-align: center;
+    text-decoration: underline;
+    text-transform: capitalize;
+    text-shadow: 3px 2px 7px brown;
+    text-indent: 30px;
+    border-width: 2px 1px 13px 2px;
+    border-style: groove;
+    box-shadow: -4px -4px #ca6f6f;
+    border-color: #95c4ed;
+    min-width: 400px;
+    padding: 20px;
+    margin: 30px 0 30px 30px;
+}
+p.one{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    text-transform: capitalize;
+    text-decoration: underline;
+    text-align: center;
+    text-indent: 20px;
+    text-shadow: 2px 2px 7px brown;
+    width: 400px;
+    height: 400px;
+    background-color: pink;
+    min-width: 500px;
+    border-width: 1px 4px 12px 4px;
+    border-style: groove;
+    border-color: brown;
+    padding: 10px ;
+    margin: 20px 0 20px 20px;
+    box-shadow: -5px -5px cornflowerblue;
+}
+p.two{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    text-transform: capitalize;
+    text-decoration: underline;
+    text-align: center;
+    text-indent: 20px;
+    text-shadow: 2px 2px 7px brown;
+    width: 400px;
+    height: 400px;
+    background-color: #f8bbd0;
+    min-width: 500px;
+    border-width: 1px 4px 12px 4px;
+    border-style: groove;
+    border-color: #ef9a9a;
+    padding: 10px ;
+    margin: 20px auto;
+    box-shadow: -5px -5px #e1bee7;
+
+}
+p.three{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    text-transform: capitalize;
+    text-decoration: underline;
+    text-align: center;
+    text-indent: 20px;
+    text-shadow: 2px 2px 7px hsl(45, 35%, 41%);
+    width: 400px;
+    height: 400px;
+    background-color: #ffecb3;
+    min-width: 500px;
+    border-width: 1px 4px 12px 4px;
+    border-style: groove;
+    border-color: #ff80ab;
+    padding: 10px ;
+    margin: 20px 20px 20px auto;
+    box-shadow: -5px -5px #384a6b;
+
+}
+body{
+    background-color: #fce4ec;
+}
